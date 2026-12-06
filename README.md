@@ -1,16 +1,18 @@
-## Hi there 👋
+# Jakub Kowal
 
-<!--
-**kovvalskyy/kovvalskyy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m a Computer Science student at the University of Gdańsk. I build and deploy full-stack web applications, including two live projects for clients.
 
-Here are some ideas to get you started:
+[LinkedIn](https://www.linkedin.com/in/jakub-kowal-kovvalskyy/)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Client projects
+
+- **Biomiódek** — an online shop with a React storefront, PHP and MariaDB backend, administration panel, payments, and shipping. [Live shop](https://biomiodek.pl/) · [Project overview](https://github.com/kovvalskyy/biomiodek.pl-ecommerce-php-przelewy24)
+- **Transport Lubiński** — a bilingual Next.js site with a fleet catalog and a PHP enquiry form. [Live site](https://transportlubinski.pl/) · [Project overview](https://github.com/kovvalskyy/transportlubinski.pl-nextjs-php)
+
+## University projects
+
+- **EV Booking** — an Express and SQLite booking API with MQTT, live SSE updates, and integration tests. [Repository](https://github.com/kovvalskyy/ev-booking-express-mqtt-sse)
+- **React Ordering Kiosk** — a product configurator, cart, and checkout flow built with React. [Repository](https://github.com/kovvalskyy/react-ordering-kiosk)
+- **Product Dashboard** — a containerized product API with Redis caching and a separate event worker. [Repository](https://github.com/kovvalskyy/product-dashboard-redis-docker)
+- **Keycloak OAuth 2.0 Product API** — role-based authorization for browser, server-rendered, and service clients. [Repository](https://github.com/kovvalskyy/keycloak-oauth2-product-api)
+- **Task Manager on Kubernetes** — a PostgreSQL-backed application with Traefik routing and blue/green deployments. [Repository](https://github.com/kovvalskyy/task-manager-kubernetes)
