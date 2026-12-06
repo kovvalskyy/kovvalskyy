@@ -6,7 +6,7 @@ I’m a Computer Science student at the University of Gdańsk. I build and deplo
 
 ## Client projects
 
-- **Biomiódek** — an online shop with a React storefront, PHP and MariaDB backend, administration panel, payments, and shipping. [Live shop](https://biomiodek.pl/) · [Project overview](https://github.com/kovvalskyy/biomiodek.pl-ecommerce-php-przelewy24)
+- **Biomiodek** — an online shop with a React storefront, PHP and MariaDB backend, administration panel, payments, and shipping. [Live shop](https://biomiodek.pl/) · [Project overview](https://github.com/kovvalskyy/biomiodek.pl-ecommerce-php-przelewy24)
 - **Transport Lubiński** — a bilingual Next.js site with a fleet catalog and a PHP enquiry form. [Live site](https://transportlubinski.pl/) · [Project overview](https://github.com/kovvalskyy/transportlubinski.pl-nextjs-php)
 
 ## University projects
