@@ -9,8 +9,9 @@ I’m a Computer Science student at the University of Gdańsk. I build and deplo
 - **Biomiodek** — an online shop with a React storefront, PHP and MariaDB backend, administration panel, payments, and shipping. [Live shop](https://biomiodek.pl/) · [Project overview](https://github.com/kovvalskyy/biomiodek.pl-ecommerce-php-przelewy24)
 - **Transport Lubiński** — a bilingual Next.js site with a fleet catalog and a PHP enquiry form. [Live site](https://transportlubinski.pl/) · [Project overview](https://github.com/kovvalskyy/transportlubinski.pl-nextjs-php)
 
-## University projects
+## University and independent projects
 
+- **Meeting Room Booking API** — a Laravel and PostgreSQL API for room availability, bookings, and cancellations. PostgreSQL prevents overlapping bookings, and concurrency tests verify the behaviour under parallel requests.
 - **SMARTCART** (in development) — a team project for planning grocery shopping and comparing prices. The app uses Expo and React Native with TypeScript, Supabase (PostgreSQL) for the backend, and MapLibre GL JS for the store map. I lead the team, designed the interface and user flows, and implemented the store map and app screens.
 - **TV Series Catalog** — a Java and Spring Boot app with a REST API, Thymeleaf views, JPA persistence, and integration tests. [Repository](https://github.com/kovvalskyy/tv-series-catalog-spring-boot)
 - **EV Booking** — an Express and SQLite booking API with MQTT, live SSE updates, and integration tests. [Repository](https://github.com/kovvalskyy/ev-booking-express-mqtt-sse)
